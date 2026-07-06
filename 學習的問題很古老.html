@@ -1,0 +1,105 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>學習的問題很古老</title>
+  <style>
+    :root { color-scheme: light; --bg:#f6f3ec; --ink:#1f2933; --muted:#64748b; --accent:#9b2c2c; --panel:#fffdf8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+    .deck { min-height:100vh; display:grid; place-items:center; padding:32px; }
+    .slide { display:none; width:min(1120px, 100%); min-height:min(680px, calc(100vh - 120px)); background:var(--panel); border:1px solid #e7dece; border-radius:8px; padding:64px 72px; box-shadow:0 18px 50px rgba(31,41,51,.12); }
+    .slide.active { display:flex; flex-direction:column; justify-content:center; }
+    .kicker { color:var(--accent); font-weight:700; letter-spacing:.08em; margin-bottom:22px; }
+    h1 { font-size:clamp(34px, 5vw, 64px); line-height:1.18; margin:0 0 30px; max-width:980px; }
+    .content { font-size:clamp(20px, 2.2vw, 30px); line-height:1.72; max-width:900px; }
+    .content p { margin:0 0 18px; }
+    .cover, .closing { background:#1f2933; color:#fffdf8; border-color:#1f2933; }
+    .cover .kicker, .closing .kicker { color:#f3c677; }
+    .cover .content, .closing .content { color:#f8ead0; }
+    .controls { position:fixed; left:50%; bottom:22px; transform:translateX(-50%); display:flex; align-items:center; gap:14px; background:rgba(255,253,248,.92); border:1px solid #e7dece; border-radius:999px; padding:10px 14px; box-shadow:0 8px 24px rgba(31,41,51,.12); }
+    button { border:0; border-radius:999px; padding:10px 16px; background:#1f2933; color:#fff; font:inherit; cursor:pointer; }
+    button:disabled { opacity:.35; cursor:default; }
+    .count { min-width:64px; text-align:center; color:var(--muted); font-variant-numeric:tabular-nums; }
+    @media (max-width: 720px) { .deck { padding:16px; } .slide { min-height:calc(100vh - 96px); padding:36px 28px; } .controls { bottom:12px; } }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <section class="slide cover" aria-label="Slide 1"><div class="kicker">HTML簡報</div><h1>教育，把學習說得太複雜了——從認知科學看，學生其實只有四種學習困難</h1><div class="content"><p>從認知科學重新看見學習困難的核心。</p></div></section>
+    <section class="slide text" aria-label="Slide 2"><div class="kicker">問題背景</div><h1>改革很多，但問題可能很古老</h1><div class="content"><p>教育改革二、三十年來，不斷推出新的理念、新的政策、新的名詞。</p>
+<p>每一項改革都立意良善，但我始終有一個疑問：</p>
+<p>我們真的找對問題了嗎？</p>
+<p>如果回到大腦認知科學，回到人類最基本的學習機制，學生學不好，其實始終只有四種可能。</p>
+<p>不是政策不夠多，而是沒有對準大腦真正運作的方式。</p></div></section>
+    <section class="slide text" aria-label="Slide 3"><div class="kicker">學習困難 1 / 4</div><h1>第一種：學生不想學——動機系統沒有被啟動</h1><div class="content"><p>大腦不是一臺被動接收資訊的機器。</p>
+<p>沒有學習動機，大腦就不會主動分配注意力；沒有注意力，資訊甚至沒有機會進入後續的認知歷程。</p>
+<p>因此，真正的問題不是老師教了多少，而是學生的大腦是否願意開始學習。</p>
+<p>如果學生不知道「為什麼要學」，再好的教材都只是背景噪音。</p>
+<p>所有教學設計，第一個要回答的問題，都應該是：</p>
+<p>如何讓學生願意投入認知資源？</p></div></section>
+    <section class="slide text" aria-label="Slide 4"><div class="kicker">學習困難 2 / 4</div><h1>第二種：學生想學，但聽不懂——工作記憶超載了</h1><div class="content"><p>許多老師誤以為，只要講得夠詳細，學生就會懂。</p>
+<p>但認知科學告訴我們，真正限制學習的，是工作記憶（Working Memory）。</p>
+<p>工作記憶容量有限。</p>
+<p>當資訊一次太多、概念跳躍太快、缺乏先備知識，大腦很快就會超載。</p>
+<p>學生不是不用功，而是大腦已經無法再處理新的資訊。</p>
+<p>因此，「教得多」從來不等於「學得多」。</p>
+<p>真正重要的是降低不必要的認知負荷，建立概念之間的連結，幫助學生形成理解。</p></div></section>
+    <section class="slide text" aria-label="Slide 5"><div class="kicker">學習困難 3 / 4</div><h1>第三種：學生聽得懂，但記不住——沒有形成長期記憶</h1><div class="content"><p>理解，不代表學會。</p>
+<p>很多學生上課時點頭如搗蒜，考試卻全部忘光。</p>
+<p>原因很簡單。</p>
+<p>資訊若沒有經過提取練習、間隔複習、反覆重建，就難以由工作記憶轉化為長期記憶。</p>
+<p>大腦不是錄影機。</p>
+<p>知識不是輸入一次就能永久保存。</p>
+<p>真正的學習，是一次又一次重新提取、重新組織的過程。</p>
+<p>因此，好的教學不是一直講新的內容，而是設計學生反覆回憶、反覆思考的機會。</p></div></section>
+    <section class="slide text" aria-label="Slide 6"><div class="kicker">學習困難 4 / 4</div><h1>第四種：學生記得住，但不會用——沒有產生知識遷移</h1><div class="content"><p>教育最常見的問題，不是不會背，而是不會用。</p>
+<p>考試可以拿高分，換個情境卻完全不知道如何應用。</p>
+<p>原因並不是學生沒有記住，而是知識仍停留在孤立的記憶，沒有建立完整的概念網絡。</p>
+<p>認知科學指出，真正的學習不是記住答案，而是形成可以跨情境運作的心智表徵（mental representation）。</p>
+<p>只有當學生理解概念背後的原理，才能把舊知識遷移到新的問題。</p>
+<p>教育真正培養的，不應只是記憶，而是遷移能力。</p></div></section>
+    <section class="slide text" aria-label="Slide 7"><div class="kicker">回到本質</div><h1>教育改革，應該回到大腦，而不是增加名詞</h1><div class="content"><p>仔細思考就會發現，所有學習困難，幾乎都能回歸這四個層次：</p>
+<p>沒有動機。</p>
+<p>無法理解。</p>
+<p>無法記憶。</p>
+<p>無法遷移。</p>
+<p>這四個問題，分別對應大腦四個核心學習機制：</p>
+<p>動機 → 理解 → 記憶 → 遷移。</p>
+<p>令人遺憾的是，許多教育改革熱衷於創造新的制度、新的名詞、新的評量方式，卻很少回頭檢視：這些改革是否真的改善了大腦的學習歷程？</p>
+<p>一項政策如果無法提升學生的學習動機，不能降低認知負荷、促進理解，不能幫助知識進入長期記憶，也不能培養知識遷移能力，那麼無論名稱多麼新穎、制度多麼完整，都很難真正改善學生的學習。</p>
+<p>教育的本質，其實沒有那麼複雜。</p>
+<p>所有教學設計、所有課程改革、所有教育政策，最後都應該回到同一個問題：它是否符合大腦的學習機制？</p>
+<p>因為學生的大腦，從來沒有因為教育改革而改變。</p>
+<p>真正需要改變的，不是學生的大腦，而是我們對學習本質的理解。</p></div></section>
+    <section class="slide closing" aria-label="Slide 8"><div class="kicker">總結</div><h1>學生學不好，先問是哪一種困難</h1><div class="content"><p>不想學、聽不懂、記不住、不會用。教學設計若能對準這四個環節，改革才會真正回到學習本身。</p></div></section>
+  </main>
+  <nav class="controls" aria-label="簡報控制">
+    <button id="prev" type="button">上一頁</button>
+    <span id="count" class="count"></span>
+    <button id="next" type="button">下一頁</button>
+  </nav>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    const prev = document.getElementById('prev');
+    const next = document.getElementById('next');
+    const count = document.getElementById('count');
+    let index = 0;
+    function show(i) {
+      index = Math.max(0, Math.min(i, slides.length - 1));
+      slides.forEach((slide, n) => slide.classList.toggle('active', n === index));
+      prev.disabled = index === 0;
+      next.disabled = index === slides.length - 1;
+      count.textContent = (index + 1) + ' / ' + slides.length;
+    }
+    prev.addEventListener('click', () => show(index - 1));
+    next.addEventListener('click', () => show(index + 1));
+    window.addEventListener('keydown', (event) => {
+      if (['ArrowRight', 'PageDown', ' '].includes(event.key)) show(index + 1);
+      if (['ArrowLeft', 'PageUp'].includes(event.key)) show(index - 1);
+    });
+    show(0);
+  </script>
+</body>
+</html>
